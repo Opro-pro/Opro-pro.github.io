@@ -1,0 +1,29 @@
+/* Theme: Dark. Same variable names as every other theme file. */
+:root {
+  color-scheme: dark;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: Georgia, "Times New Roman", serif;
+
+  --bg: #160d1f;
+  --text: #818181;
+  --heading: #8c10c5;
+  --muted: #9a87a5;
+  --border: #f0f0f0;
+  --border-strong: #000000;
+  --surface: #240b33;
+  --input-bg: #3d3b3d;
+  --row-hover: #000c11;
+
+  --sidebar-bg: #5b5664;
+  --sidebar-text: #aeb7c8;
+  --sidebar-heading: #fcf5fd;
+  --sidebar-muted: #eff4ff;
+  --sidebar-hover: #161c26;
+  --sidebar-ring: #1f2734;
+
+  --accent: #ff0eff;
+  --accent-text: #000000;
+  --link: #74b9f5;
+  --link-hover: #1361aa;
+  --focus: #000000;
+}

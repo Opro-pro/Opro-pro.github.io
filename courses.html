@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="[Courses / projects / hobby] page of Owen Prowse">
+  <title>Owens Website - My Courses</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/theme-light.css" id="themeLink">
+</head>
+<body>
+
+  <div class="layout">
+
+    <header class="sidebar">
+      <img class="avatar" src="images/profile.svg" alt="[Describe your photo]" width="240" height="240">
+      <h1>Owen Prowse</h1>
+      <p class="tagline">CS student &amp; aspiring software engineer</p>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html" class="active">My Courses</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#favorites">Favorites</a></li>
+        </ul>
+      </nav>
+
+      <div class="theme-picker">
+        <label for="themeSelect">Theme</label>
+        <select id="themeSelect">
+          <option value="css/theme-light.css">Light</option>
+          <option value="css/theme-dark.css">Dark</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+
+      <section id="intro" class="hero">
+        <p class="eyebrow">Courses &amp; Projects</p>
+        <h2>My Courses and Projects</h2>
+        <p>This semester, My classes lacked a lot of projects but the ones I did complete were very interesting to say the least.</p>
+        <p><a href="index.html#classes">&larr; Back to my classes on the home page</a></p>
+      </section>
+
+      <section id="items">
+        <h2> Projects/Essays</h2>
+
+        <article>
+          <h3>Heads/Tails</h3>
+          <figure>
+            <img src="images/coins.gif" alt="[Describe image]" width="320" height="200">
+          </figure>
+          <p>We had to flip a coin 50 times and record the results.</p>
+          <h4>what I liked and didn't like</h4>
+          <ul>
+            <li>Having to flip a coin 50 times felt tedious.</li>
+            <li>reviewing the variance in results was interesting across everyones submissions.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Essay about movies that were books</h3>
+          <figure>
+            <img src="images/charlie.gif" alt="[Describe image]" width="320" height="200">
+          </figure>
+          <p>We had to write an essay about movies that were based on books. I wrote about A Beautiful Mind.</p>
+          <h4>What I liked and didn't like</h4>
+          <ul>
+            <li>Writing about the differences between the movie and the book was insightful.</li>
+            <li>The research process was time-consuming, but quite interesting.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="summary">
+        <h2>Summary Table</h2>
+        <table>
+          <thead>
+            <tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Heads/Tails</td><td>Project</td><td>Done</td></tr>
+            <tr><td>Essay about movies that were books</td><td>Project</td><td>Done</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <footer>
+        <p>&copy; <span id="year">2026</span> Owen Prowse. Built with HTML, CSS &amp; JavaScript.</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="js/theme.js"></script>
+</body>
+</html>

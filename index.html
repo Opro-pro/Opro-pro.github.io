@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal home page of Owen Prowse">
+  <title>Owens Website - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/theme-light.css" id="themeLink">
+</head>
+<body>
+
+  <div class="layout">
+
+    <header class="sidebar">
+      <img class="avatar" src="images/snrpic.JPG" alt="personal picture" width="240" height="240">
+      <h1>Owen Prowse</h1>
+      <p class="tagline">CS student &amp; aspiring software engineer</p>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="courses.html">My Courses</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#favorites">Favorites</a></li>
+        </ul>
+      </nav>
+
+      <div class="theme-picker">
+        <label for="themeSelect">Theme</label>
+        <select id="themeSelect">
+          <option value="css/theme-light.css">Light</option>
+          <option value="css/theme-dark.css">Dark</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+
+      <section id="welcome" class="hero">
+        <p class="eyebrow">Welcome</p>
+        <p id="welcomeMessage" aria-live="polite">Loading...</p>
+        <p id="lastVisit"></p>
+
+        <form id="nameForm">
+          <label for="nameInput">Enter your name:</label>
+          <input type="text" id="nameInput" name="name" placeholder="Your name" required>
+          <button type="submit">Save</button>
+        </form>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <p>I'm Owen Prowse, a Computer Science student
+           at Oakland Community College. Im interested in game development
+           and game hardware design. My dream job is to work as a console/game
+           developer at a major gaming company, such as Nintendo/Valve. </p>
+      </section>
+
+      <section id="classes">
+        <h2>What I'm Taking Right Now</h2>
+        <ul>
+          <li>ENG-1510 &ndash; Composition 1</li>
+          <li>MAT-1580 &ndash; Statistics</li>
+          <li>CIS-1440 &ndash; Front End Web Technologies</li>
+        </ul>
+        <p>See details on my <a href="courses.html">courses page</a>.</p>
+      </section>
+
+      <section id="schedule">
+        <h2>Weekly Schedule</h2>
+        <table>
+          <caption>My weekly class schedule</caption>
+          <thead>
+            <tr>
+              <th scope="col">Course</th>
+              <th scope="col">Days</th>
+              <th scope="col">Time</th>
+              <th scope="col">Room</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Statistics</td><td>Mon/Wed</td><td>[10:00 AM]</td><td>A206</td></tr>
+            <tr><td>Composition 1</td><td>Mon/Wed</td><td>[1:00 PM]</td><td>A110</td></tr>
+            <tr><td>Front End Web Technologies</td><td>Online</td><td>N/A</td><td>N/A</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="favorites">
+        <h2>My Top 3 Favorite Anime</h2>
+        <ol>
+          <li>Jojo's Bizarre Adventure</li>
+          <li>Dragon Ball Z Kai</li>
+          <li>Steins;Gate</li>
+        </ol>
+        <figure>
+          <img src="images/kakyoin.gif" alt="[Describe this image]" width="320" height="200">
+          <figcaption>Infamous Jojos Bizarre Adventure Gif</figcaption>
+        </figure>
+      </section>
+
+      <section id="games">
+        <h2>My Top 3 Favorite Games</h2>
+        <ol>
+          <li>Super Mario Odyssey</li>
+          <li>Fortnite</li>
+          <li>Celeste</li>
+        </ol>
+      </section>
+
+      <footer>
+        <p>&copy; <span id="year">2026</span> Owen Prowse. Built with HTML, CSS &amp; JavaScript.</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="js/theme.js"></script>
+  <script src="js/welcome.js"></script>
+</body>
+</html>
